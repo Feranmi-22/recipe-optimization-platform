@@ -1,0 +1,30 @@
+{
+  "name": "recipe-optimization-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Recipe Optimization & Meal Planning Platform",
+  "main": "server/dist/server.js",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "build": "cd server && npm run build && cd ../client && npm run build",
+    "start": "cd server && npm start",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm start",
+    "test": "cd server && npm test",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": [
+    "recipe",
+    "optimization",
+    "meal-planning",
+    "nutrition",
+    "ai",
+    "typescript",
+    "react",
+    "nodejs"
+  ],
+  "author": "Joshua Felix",
+  "license": "UNLICENSED",
+  "private": true
+}
